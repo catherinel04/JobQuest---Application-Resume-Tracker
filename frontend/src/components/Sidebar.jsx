@@ -11,7 +11,7 @@ const NAV = [
 
 export default function Sidebar({ counts, profile }) {
   return (
-    <aside className="hidden md:flex md:w-[260px] shrink-0 flex-col border-r border-black/5 bg-white/60 backdrop-blur-sm">
+    <aside className="hidden md:flex md:w-[260px] shrink-0 flex-col h-screen sticky top-0 border-r border-black/5 bg-white/60 backdrop-blur-sm">
       <div className="flex items-center gap-3 px-6 py-6">
         <div className="flex h-10 w-10 items-center justify-center rounded-2xl bg-jq-gradient text-white shadow-card">
           <Sparkles size={18} strokeWidth={2.5} />

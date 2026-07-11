@@ -13,17 +13,6 @@ import StatusDropdown from "./StatusDropdown.jsx";
 import { statusStyle, formatSalary, formatDate, initials } from "../lib/constants";
 import { api } from "../lib/api.js";
 
-function CompanyAvatar({ name, color }) {
-  return (
-    <div
-      className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full text-sm font-bold text-white"
-      style={{ backgroundColor: color }}
-    >
-      {initials(name)}
-    </div>
-  );
-}
-
 function StatusTimeline({ history }) {
   if (!history?.length) return <p className="text-sm text-ink/40">No status changes logged yet.</p>;
   return (
@@ -286,13 +275,12 @@ export default function ApplicationCard({ app, resumes, onChange, onDelete, onEd
 
   return (
     <div className="overflow-hidden rounded-2xl border border-black/5 bg-white shadow-card">
-      <div className="flex" style={{ borderLeft: `4px solid ${style.solid}` }}>
-        <div className="flex w-full flex-col gap-3 p-5 sm:flex-row sm:items-center sm:gap-4">
+      <div className="flex" style={{ borderLeft: `8px solid ${style.solid}` }}>
+        <div className="flex w-full flex-col gap-3 py-3 px-5 sm:flex-row sm:items-center sm:gap-4">
           <button
             className="flex flex-1 items-center gap-3.5 text-left min-w-0"
             onClick={() => setExpanded((e) => !e)}
           >
-            <CompanyAvatar name={local.company} color={style.solid} />
             <div className="min-w-0">
               <p className="truncate font-display text-base font-bold" style={{ color: style.solid }}>
                 {local.company}

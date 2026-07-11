@@ -30,7 +30,6 @@ export default function StatusDropdown({ status, onChange, size = "md" }) {
         <span className={`h-1.5 w-1.5 rounded-full ${style.dot}`} />
         {status}
         <Pencil size={12} className="opacity-60" />
-        <ChevronDown size={13} className={`opacity-60 transition-transform ${open ? "rotate-180" : ""}`} />
       </button>
 
       {open && (

@@ -36,12 +36,11 @@ export default function Dashboard() {
       <h1 className="font-display text-3xl font-extrabold text-ink">
         {g.text}, {firstName}! <span className="ml-1">{g.emoji}</span>
       </h1>
-      <p className="mt-1 text-ink/50">Here's where your job search stands.</p>
+      <p className="mt-1 text-ink/50">What's the status on your job search?</p>
 
       <div className="relative mt-6 overflow-hidden rounded-3xl bg-jq-gradient p-7 text-white shadow-card">
-        <Mail size={130} className="pointer-events-none absolute -right-4 -top-4 opacity-15" />
         <p className="font-display text-5xl font-extrabold">{stats?.total ?? "—"}</p>
-        <p className="mt-1 text-lg font-bold">applications submitted</p>
+        <p className="mt-1 text-lg font-bold">applications submitted!</p>
         <p className="mt-1 text-sm text-white/80">
           {stats?.active ?? 0} active · {stats?.interviewing ?? 0} interview
           {stats?.interviewing === 1 ? "" : "s"} · {stats?.offers ?? 0} offer{stats?.offers === 1 ? "" : "s"}

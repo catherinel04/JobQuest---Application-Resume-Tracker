@@ -122,7 +122,7 @@ export default function Applications({ onDataChange }) {
         </SelectPill>
       </div>
 
-      <div className="space-y-4">
+      <div className="space-y-2">
         {loading && <p className="text-sm text-ink/40">Loading applications...</p>}
         {!loading && apps.length === 0 && (
           <div className="rounded-2xl border border-dashed border-black/10 bg-white p-10 text-center">
